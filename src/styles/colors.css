@@ -1,0 +1,46 @@
+/* ==========================================================================
+   DESIGN TOKENS
+   Edit colors, fonts and radius here — every component uses these variables.
+   ========================================================================== */
+
+:root {
+  /* --- Base ink / dark tones --- */
+  --ink: #1c1712;
+  --ink-2: #251e16;
+  --ink-3: #332918;
+
+  /* --- Accent: terracotta (primary brand accent) --- */
+  --terracotta: #c1603d;
+  --terracotta-deep: #8c4227;
+  --terracotta-light: #e0916f;
+
+  /* --- Accent: moss (secondary brand accent) --- */
+  --moss: #5c6b45;
+  --moss-deep: #333d24;
+  --moss-light: #96a578;
+
+  /* --- Cream / background tones --- */
+  --cream: #f5efe2;
+  --cream-2: #ebe1ca;
+
+  /* --- Text colors --- */
+  --text-dark: #241c14;
+  --text-light: #f6f1e4;
+  --muted-dark: #726a5a;
+  --muted-light: #cdc0a6;
+
+  /* --- Lines / borders --- */
+  --line-dark: rgba(28, 23, 18, 0.13);
+  --line-light: rgba(246, 241, 228, 0.18);
+
+  /* --- Shape --- */
+  --radius: 20px;
+
+  /* --- Typography --- */
+  --serif: 'Fraunces', serif;
+  --sans: 'Space Grotesk', sans-serif;
+  --mono: 'IBM Plex Mono', monospace;
+
+  /* --- Motion --- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
